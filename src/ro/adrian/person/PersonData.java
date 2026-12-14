@@ -8,11 +8,11 @@ public class PersonData {
 
   public static List<Person> createPersons() {
     return List.of(
-        new Person("Alexandra", 23, EmploymentStatus.Student),
-        new Person("Carlos", 23, EmploymentStatus.Hired),
-        new Person("Lukas", 20, EmploymentStatus.Unemployed),
-        new Person("Pierre", 25, EmploymentStatus.Hired),
-        new Person("Marco", 21, EmploymentStatus.Student));
+        new Person("Alexandra", 23, EmploymentStatus.STUDENT),
+        new Person("Carlos", 23, EmploymentStatus.HIRED),
+        new Person("Lukas", 20, EmploymentStatus.UNEMPLOYED),
+        new Person("Pierre", 25, EmploymentStatus.HIRED),
+        new Person("Marco", 21, EmploymentStatus.STUDENT));
   }
 
   public static Map<Person, List<Hobby>> createHobbiesByPerson(

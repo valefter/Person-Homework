@@ -42,14 +42,15 @@ public class PersonApplication {
 
     System.out.println(selectedPerson.getName() + ":");
 
-    personHobbies.forEach(
-        hobby -> {
-          String countries =
-              hobby.getAddresses().stream()
-                  .map(address -> String.valueOf(address.getCountry()))
-                  .collect(Collectors.joining(", "));
+    personHobbies.forEach(PersonApplication::printHobbyDetails);
+  }
 
-          System.out.println(" " + hobby.getName() + " -> " + countries);
-        });
+  private static void printHobbyDetails(Hobby hobby) {
+    String countries =
+            hobby.getAddresses().stream()
+                    .map(address -> address.getCountry().name())
+                    .collect(Collectors.joining(", "));
+
+    System.out.println(" " + hobby.getName() + " -> " + countries);
   }
 }
